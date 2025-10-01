@@ -15,7 +15,7 @@ The player who will be playing as the main character, Manny, who is lost in the 
 Geometry Dash, Temple Run, Run
 ### Game visuals: 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2ff30e0f-ebb2-478f-8cd3-99f2258ef10d" />   
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5e863ddb-3246-4e9d-9419-83588569ad4b" />
+<img width="450" height="375" alt="image" src="https://github.com/user-attachments/assets/5e863ddb-3246-4e9d-9419-83588569ad4b" />
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/23a3fa67-3b34-4c41-99f3-69d7ac537da4" />
 <img width="400" height="290" alt="image" src="https://github.com/user-attachments/assets/57075a3c-10c3-4816-bad8-916fcd1a54db" />
 
