@@ -17,6 +17,8 @@ Geometry Dash, Temple Run, Run
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2ff30e0f-ebb2-478f-8cd3-99f2258ef10d" />   
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5e863ddb-3246-4e9d-9419-83588569ad4b" />
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/23a3fa67-3b34-4c41-99f3-69d7ac537da4" />
-
 chatgpt
+
+![ss_of_manny](https://github.com/user-attachments/assets/f75a292e-81fe-4b05-bc6f-58ddc6663bd4)
+
 
