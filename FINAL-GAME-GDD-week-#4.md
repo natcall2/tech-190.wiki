@@ -8,7 +8,7 @@ After a day full of adventure Manny the monkey is lost and cant find his way bac
 ### Game  outline:
 The player who will be playing as the main character, Manny, who is lost in the middle of the jungle and must go through multiple barriers to eventually find his way back home. The player will encounter toxic vines, sharp spikes, stones, and the floor is a pool of poisonous snakes that Manny must avoid at all costs. If the Manny touches any of those components he "dies" and the level will start over. As the player gets through each level the speed of the obstacles will increase and become harder to complete. The player can also collect power ups that will help them complete the game.
 ### USP:  
-* Slow motion power up no matter how fast or hoe much of the level you've completed
+* Slow motion power up no matter how fast or how much of the level you've completed
 * Banana lives, collect 3 bananas it gives you an extra life per level
 * Invincible power up where you are immune to obstacles  
 ### Similar competitive products:
