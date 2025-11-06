@@ -1,0 +1,1 @@
+This week I have mostly been focusing on figuring out the details to my game so I can start my GDD. There's a bonus chapter on the textbook that has a 10 page GDD example that I have been using. I have also started the storyboarding process to implement in my GDD.
