@@ -1,0 +1,1 @@
+A lot of these weeks has been the same slowly adding and completing my game
